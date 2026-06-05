@@ -1,53 +1,97 @@
-<section id="register">
-    <h2>Đăng ký đội thi</h2>
-    <form>
-        <fieldset>
-            <legend>Thông tin đội thi</legend>
-            <p>
-                <label for="teamName">Tên đội:</label>
-                <input type="text" id="teamName" name="teamName" required>
-            </p>
-            <p>
-                <label for="leaderName">Đội trưởng:</label>
-                <input type="text" id="leaderName" name="leaderName" required>
-            </p>
-            <p>
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email" required>
-            </p>
-        </fieldset>
-        <fieldset>
-            <legend>Bảng thi đấu</legend>
-            <label>
-                <input type="radio" name="division" value="web" required>Web Development
-            </label>
-            <br>
-            <label>
-                <input type="radio" name="division" value="mobile" required>Mobile Development
-            </label>
-            <br>
-            <label>
-                <input type="radio" name="division" value="ai" required>AI/Machine Learning
-            </label>
-        </fieldset>
-        <fieldset>
-            <legend>Kỹ năng của đội</legend>
-            <label>
-                <input type="checkbox" name="skills" value="html">HTML
-            </label>
-            <br>
-            <label>
-                <input type="checkbox" name="skills" value="CSS">CSS
-            </label>
-            <br>
-            <label>
-                <input type="checkbox" name="skills" value="JavaScipt">JavaScipt
-            </label>
-            <br>
-            <label>
-                <input type="checkbox" name="skills" value="C++">C++
-            </label>
-        </fieldset>
-        <button type="submit">Đăng ký</button>
-    </form>
-</section>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="">About</a></li>
+                <li><a href="">Schedule</a></li>
+                <li><a href="">Rules</a></li>
+                <li><a href="">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Build The Future With Code</h2>
+            <p>Join TechBugs Hackathon 2026</p>
+            <button>Register Now</button>
+        </section>
+        <section>
+            <h2>About Event</h2>
+            <p>Thông tin giới thiệu cuộc thi.</p>
+        </section>
+        <section>
+            <h2>Event Information</h2>
+            <article>
+                <h3>Date</h3>
+                <p>20-21 July 2026</p>
+            </article>
+            <article>
+                <h3>Location</h3>
+                <p>TechBugs Innovation Center</p>
+            </article>
+            <article>
+                <h3>Prize Pool</h3>
+                <p>$1800</p>
+            </article>
+        </section>
+        <section id="register">
+        <h2>Đăng ký đội thi</h2>
+        <form>
+            <fieldset>
+                <legend>Thông tin đội thi</legend>
+                <p>
+                    <label for="teamName">Tên đội:</label>
+                    <input type="text" id="teamName" name="teamName" required>
+                </p>
+                <p>
+                    <label for="leaderName">Đội trưởng:</label>
+                    <input type="text" id="leaderName" name="leaderName" required>
+                </p>
+                <p>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </p>
+            </fieldset>
+            <fieldset>
+                <legend>Bảng thi đấu</legend>
+                <label>
+                    <input type="radio" name="division" value="web" required>Web Development
+                </label>
+                <br>
+                <label>
+                    <input type="radio" name="division" value="mobile" required>Mobile Development
+                </label>
+                <br>
+                <label>
+                    <input type="radio" name="division" value="ai" required>AI/Machine Learning
+                </label>
+            </fieldset>
+            <fieldset>
+                <legend>Kỹ năng của đội</legend>
+                <label>
+                    <input type="checkbox" name="skills" value="html">HTML
+                </label>
+                <br>
+                <label>
+                    <input type="checkbox" name="skills" value="CSS">CSS
+                </label>
+                <br>
+                <label>
+                    <input type="checkbox" name="skills" value="JavaScipt">JavaScipt
+                </label>
+                <br>
+                <label>
+                    <input type="checkbox" name="skills" value="C++">C++
+                </label>
+            </fieldset>
+            <button type="submit">Đăng ký</button>
+        </form>
+        </section>
+    </main>
+</body>    
+</html>
